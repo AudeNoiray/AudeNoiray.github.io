@@ -5,10 +5,13 @@ After working as a research engineer at INRIA, she decided to pursue a PhD in la
 
 **Research Experience**:
 
-Research Engineer in Natural Language Processing (Inria - Paris): Text analysis, semantic information extraction, and named entity recognition.
-Intern (GETALP - Grenoble): Evaluating the acceptability of augmentative and alternative communication (AAC) tools for children with speech access difficulties.
+2026: in-doc at the ZAS (Berlin) to investigate the relation between respiratory control and vocal development in infants.
+2024: Research Engineer in Natural Language Processing (Inria - Paris): Text analysis, semantic information extraction, and named entity recognition.
+2020: Intern (GETALP - Grenoble): Evaluating the acceptability of augmentative and alternative communication (AAC) tools for children with speech access difficulties.
 
 **Publications/conferences**:
+
+Noiray, A., Chasseur, L., & Rubertus, E. (2026). Capturing Infant Babbling with Ultrasound Imaging: Evidence for Early Tongue Control. Ultrafest XII, Paris, 19-20 novembre.
 
 Chasseur, L., Meary, D., & Noiray, A. (2026). Relation between infants’ vocal development and their attention to talking faces. Rencontre Nationale des BabyLabs de France, Grenoble, October 15-16.
 

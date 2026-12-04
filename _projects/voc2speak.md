@@ -31,10 +31,21 @@ Doctoral fellow: Lucie Chasseur
 ## Publications
 
 **Peer-reviewed publications**:  
-Fuchs, S., Jover, M., Noiray, A., Petrone, C. (in press). On the development of breathing and vocalization in a prelinguistic child: A case study. Folia Phoniatrica et Logopaedica DOI: 10.1159/000547328 [paper](https://www.researchgate.net/publication/389875157_On_the_development_of_breathing_and_vocalization_in_a_prelinguistic_child_A_case_study).
+Fuchs, S., Rubertus, E., Koenig, L. L., & Noiray, A. (2026). Toward a Fuller Integration of Respiratory Rhythms Into Research on Infant Vocal and Motor Development. Annals of the New York Academy of Sciences, 1556(1) [paper](https://nyaspubs.onlinelibrary.wiley.com/doi/full/10.1111/nyas.70197).
+
+Fuchs, S., Jover, M., Noiray, A., & Petrone, C. (in press). On the development of breathing and vocalization in a prelinguistic child: A case study. Folia Phoniatrica et Logopaedica DOI: 10.1159/000547328 [paper](https://www.researchgate.net/publication/389875157_On_the_development_of_breathing_and_vocalization_in_a_prelinguistic_child_A_case_study).
 
 **Communications**:  
-Fuchs, S., Jover, M., Noiray, A., & Petrone, C (2025). Le co-développement du contrôle respiratoire et vocal du nourrisson : une exploration longitudinale. Journées de Phonétique Clinique, 10-12 Juin, Sète
+
+Noiray, A., Chasseur, L., & Rubertus, E. (2026). Capturing Infant Babbling with Ultrasound imaging: Evidence for Early Tongue Control. Ultrafest, November 17th.
+
+Chasseur, L., Meary, D., & Noiray, A. (2026). Relation between infants’ vocal development and their attention to talking faces. Rencontre Nationale des BabyLabs de France, Grenoble, October 15-16.
+
+Belia, M., Chasseur, L., Fabre, F., Goupil, L., Grandchamp, R. & A. Noiray, A. (2026). Does babbling tune the infant brain? Developmental links between babbling and speech tracking. Rencontre Nationale des BabyLabs de France, Grenoble, 15-16 octobre.
+
+Chasseur L., Lepain, A., Armengaud, L., Peperkamp, S., Vilain, & A., Noiray, A.(2026). Investigating vowel (dis)harmony in French babblers. International Conference on Infant Studies (ICIS), 6-7 juillet, Panama.
+
+Fuchs, S., Jover, M., Noiray, A., & Petrone, C. (2025). Le co-développement du contrôle respiratoire et vocal du nourrisson : une exploration longitudinale. Journées de Phonétique Clinique, 10-12 Juin, Sète.
 
 ---
 
